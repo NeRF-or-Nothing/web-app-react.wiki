@@ -7,7 +7,7 @@ https://www.figma.com/file/PrUxO16PMP2dKWc7oQS77L/NerF?node-id=0%3A1
 
 # Design Info:
 ### Mock up 1.0 -- Landing page Collapsed: 
-design_n_mock_ups/Homepage collaped.png
+![](https://github.com/NeRF-or-Nothing/web-app-react/blob/d45378814b532be875503636d77a02addae79b04/design_n_mock_ups/Homepage%20collaped.png)
 
 ### Color Accents: 
 1. #5680E9
